@@ -27,7 +27,7 @@ server {
 #
 #     client_max_body_size 3M;
 #
-#     if ($host != "your-domain.com") {
+#     if ($host != "you-domain.com") {
 #         return 301 $scheme://your-domain.com$request_uri;
 #     }
 #
